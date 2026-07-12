@@ -1,0 +1,79 @@
+/* ============================================================
+   THEMES — four ready-made palettes.
+   Pick via `theme` in site.config.js or the floating switcher.
+   Tokens:
+   --bg          page background
+   --bg-deep     darker/paler companion surface (preloader, footer)
+   --surface     cards
+   --heading     display text
+   --text        body text
+   --accent      brand color (buttons, highlights)
+   --accent-contrast  text on accent
+   --line        hairline borders
+   --line-strong outline text stroke
+   --tint-1/2/3  story section background phases
+   ============================================================ */
+
+/* ----- LUXE — near-black + champagne gold (high fashion) ----- */
+:root[data-theme="luxe"] {
+  --bg: #12100d;
+  --bg-deep: #0c0b09;
+  --surface: #1b1815;
+  --heading: #f4ede1;
+  --text: #b9b0a2;
+  --accent: #d4af6a;
+  --accent-contrast: #14110c;
+  --line: rgba(212, 175, 106, 0.16);
+  --line-strong: rgba(212, 175, 106, 0.34);
+  --tint-1: #12100d;
+  --tint-2: #1a150e;
+  --tint-3: #221a10;
+}
+
+/* ----- IVORY — warm gallery white + ink (minimal) ----- */
+:root[data-theme="ivory"] {
+  --bg: #f5f1e8;
+  --bg-deep: #ece6d9;
+  --surface: #fdfbf6;
+  --heading: #1c1a17;
+  --text: #5f594e;
+  --accent: #b3541e;
+  --accent-contrast: #fdfbf6;
+  --line: rgba(28, 26, 23, 0.12);
+  --line-strong: rgba(28, 26, 23, 0.28);
+  --tint-1: #f5f1e8;
+  --tint-2: #efe6d6;
+  --tint-3: #e9dcc4;
+}
+
+/* ----- OCEAN — deep navy + electric cyan (modern) ----- */
+:root[data-theme="ocean"] {
+  --bg: #071a2b;
+  --bg-deep: #051220;
+  --surface: #0c2438;
+  --heading: #eaf6fd;
+  --text: #93aec2;
+  --accent: #35c3f0;
+  --accent-contrast: #04141f;
+  --line: rgba(53, 195, 240, 0.16);
+  --line-strong: rgba(53, 195, 240, 0.34);
+  --tint-1: #071a2b;
+  --tint-2: #082133;
+  --tint-3: #0a293d;
+}
+
+/* ----- EMERALD — deep green + brass (heritage optician) ----- */
+:root[data-theme="emerald"] {
+  --bg: #0a1f18;
+  --bg-deep: #071711;
+  --surface: #11291f;
+  --heading: #eef3e9;
+  --text: #9db3a4;
+  --accent: #c9a24b;
+  --accent-contrast: #0b1c14;
+  --line: rgba(201, 162, 75, 0.16);
+  --line-strong: rgba(201, 162, 75, 0.34);
+  --tint-1: #0a1f18;
+  --tint-2: #0c261c;
+  --tint-3: #103021;
+}

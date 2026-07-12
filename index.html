@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="en" data-theme="luxe">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lumière Opticals — Premium Eyewear Studio</title>
+    <meta name="description" content="Designer frames, precision lenses and expert eye care. Visit our studio or order on WhatsApp." />
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>👓</text></svg>" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..700&family=Outfit:wght@300..700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/src/styles/base.css" />
+    <link rel="stylesheet" href="/src/styles/themes.css" />
+    <link rel="stylesheet" href="/src/styles/sections.css" />
+  </head>
+  <body>
+    <!-- ===== Preloader ===== -->
+    <div class="preloader" id="preloader">
+      <div class="preloader__inner">
+        <span class="preloader__name" data-bind="shopName">Lumière Opticals</span>
+        <span class="preloader__count" id="preloaderCount">0</span>
+      </div>
+    </div>
+
+    <!-- ===== Navbar ===== -->
+    <header class="nav" id="nav">
+      <a class="nav__brand" href="#top">
+        <span class="nav__mark" data-bind="logoMark">◐</span>
+        <span data-bind="shopName">Lumière Opticals</span>
+      </a>
+      <nav class="nav__links">
+        <a href="#collection">Collection</a>
+        <a href="#featured">Featured</a>
+        <a href="#services">Services</a>
+        <a href="#visit">Visit Us</a>
+      </nav>
+      <a class="btn btn--small nav__cta" data-wa="Hi! I'd like to book an eye test." target="_blank" rel="noopener">
+        Book Eye Test
+      </a>
+    </header>
+
+    <main id="top">
+      <!-- ===== Hero ===== -->
+      <section class="hero" id="hero">
+        <div class="hero__bg" aria-hidden="true"></div>
+        <div class="hero__content">
+          <p class="hero__eyebrow" data-bind="hero.eyebrow">Premium Eyewear Studio</p>
+          <h1 class="hero__title" id="heroTitle" aria-label="See the world in style."></h1>
+          <p class="hero__sub" data-bind="hero.sub"></p>
+          <div class="hero__actions">
+            <a href="#collection" class="btn btn--primary" data-bind="hero.cta">Explore Collection</a>
+            <a class="btn btn--ghost" data-wa="Hi! I'd like to know more about your frames." target="_blank" rel="noopener">
+              Chat on WhatsApp
+            </a>
+          </div>
+        </div>
+        <div class="hero__visual" id="heroVisual">
+          <div class="hero__imgwrap">
+            <img id="heroImg" src="img/hero.jpg" alt="Premium eyeglasses" />
+          </div>
+          <div class="hero__ring" aria-hidden="true"></div>
+        </div>
+        <div class="hero__scrollcue" id="scrollCue">
+          <span></span>
+          Scroll
+        </div>
+      </section>
+
+      <!-- ===== Pinned scroll story ===== -->
+      <section class="story" id="story">
+        <div class="story__pin" id="storyPin">
+          <div class="story__tint story__tint--2" aria-hidden="true"></div>
+          <div class="story__tint story__tint--3" aria-hidden="true"></div>
+          <div class="story__media">
+            <img id="storyImg" src="img/story.jpg" alt="Eyewear craftsmanship" />
+          </div>
+          <div class="story__copy" id="storyCopy"><!-- beats injected --></div>
+          <div class="story__progress" id="storyProgress"><i></i></div>
+        </div>
+      </section>
+
+      <!-- ===== Collection grid ===== -->
+      <section class="collection section" id="collection">
+        <div class="section__head">
+          <p class="section__eyebrow">New Arrivals</p>
+          <h2 class="section__title" data-split>Frames that turn heads</h2>
+        </div>
+        <div class="collection__grid" id="productGrid"><!-- products injected --></div>
+      </section>
+
+      <!-- ===== Horizontal showcase ===== -->
+      <section class="showcase" id="featured">
+        <div class="showcase__pin">
+          <div class="showcase__head">
+            <p class="section__eyebrow">Featured</p>
+            <h2 class="section__title">The signature line</h2>
+          </div>
+          <div class="showcase__track" id="showcaseTrack"><!-- slides injected --></div>
+        </div>
+      </section>
+
+      <!-- ===== Services + stats ===== -->
+      <section class="services section" id="services">
+        <div class="section__head">
+          <p class="section__eyebrow">What we do</p>
+          <h2 class="section__title" data-split>More than a spectacle shop</h2>
+        </div>
+        <div class="services__grid" id="servicesGrid"><!-- services injected --></div>
+        <div class="services__media">
+          <img src="img/eyetest.jpg" alt="Eye examination" loading="lazy" />
+          <img src="img/portrait.jpg" alt="Happy customer wearing glasses" loading="lazy" />
+        </div>
+        <div class="stats" id="statsRow"><!-- stats injected --></div>
+      </section>
+
+      <!-- ===== Testimonials ===== -->
+      <section class="testimonials" id="testimonials">
+        <div class="section__head section__head--center">
+          <p class="section__eyebrow">Kind words</p>
+          <h2 class="section__title" data-split>Loved by thousands of eyes</h2>
+        </div>
+        <div class="marquee" id="marqueeA"><div class="marquee__inner"></div></div>
+        <div class="marquee marquee--reverse" id="marqueeB"><div class="marquee__inner"></div></div>
+      </section>
+
+      <!-- ===== Brands ===== -->
+      <section class="brands">
+        <p class="brands__label">Brands we carry</p>
+        <div class="marquee marquee--brands" id="brandMarquee"><div class="marquee__inner"></div></div>
+      </section>
+
+      <!-- ===== Visit us ===== -->
+      <section class="visit section" id="visit">
+        <div class="visit__info">
+          <p class="section__eyebrow">Visit the studio</p>
+          <h2 class="section__title" data-split>Come say hello</h2>
+          <address class="visit__address" data-bind="address"></address>
+          <table class="visit__hours" id="hoursTable"></table>
+          <div class="visit__actions">
+            <a class="btn btn--primary" id="directionsBtn" target="_blank" rel="noopener">Get Directions</a>
+            <a class="btn btn--ghost" data-wa="Hi! I'd like to book an eye test." target="_blank" rel="noopener">Book an Eye Test</a>
+          </div>
+          <p class="visit__contact">
+            <a id="phoneLink"></a>
+            <a id="emailLink"></a>
+          </p>
+        </div>
+        <div class="visit__map">
+          <iframe
+            id="mapFrame"
+            title="Store location map"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            allowfullscreen
+          ></iframe>
+        </div>
+      </section>
+    </main>
+
+    <!-- ===== Footer ===== -->
+    <footer class="footer">
+      <div class="footer__big" aria-hidden="true" data-bind="shopName">Lumière Opticals</div>
+      <div class="footer__row">
+        <p class="footer__note" data-bind="footer.note"></p>
+        <div class="footer__socials" id="socialLinks"></div>
+        <p class="footer__credit">
+          <span id="copyright"></span> · <a id="creditLink" target="_blank" rel="noopener"></a>
+        </p>
+      </div>
+    </footer>
+
+    <!-- ===== Floating WhatsApp ===== -->
+    <a class="wa-float" id="waFloat" data-wa="Hi! I have a question about your eyewear." target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+      <svg viewBox="0 0 32 32" width="26" height="26" fill="currentColor" aria-hidden="true">
+        <path d="M16 3C9.4 3 4 8.4 4 15c0 2.1.6 4.2 1.7 6L4 29l8.2-1.6c1.2.6 2.5.9 3.8.9 6.6 0 12-5.4 12-12S22.6 3 16 3zm0 21.8c-1.2 0-2.4-.3-3.5-.9l-.4-.2-4.9 1 1-4.7-.3-.4c-1-1.6-1.5-3.4-1.5-5.3 0-5.4 4.4-9.8 9.8-9.8s9.8 4.4 9.8 9.8-4.6 10.5-10 10.5zm5.4-7.4c-.3-.1-1.7-.9-2-1s-.5-.1-.7.1-.8 1-.9 1.2-.3.2-.6.1c-.3-.1-1.2-.5-2.4-1.5-.9-.8-1.5-1.8-1.6-2.1s0-.4.1-.6c.1-.1.3-.3.4-.5.1-.2.2-.3.3-.5s0-.4 0-.5c-.1-.1-.7-1.6-.9-2.2-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4s-1 1-1 2.5 1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.7-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.4z"/>
+      </svg>
+    </a>
+
+    <!-- ===== Theme switcher (demo tool) ===== -->
+    <div class="themer" id="themer" hidden>
+      <span class="themer__label">Theme</span>
+      <button data-set-theme="luxe" aria-label="Luxe theme" title="Luxe"></button>
+      <button data-set-theme="ivory" aria-label="Ivory theme" title="Ivory"></button>
+      <button data-set-theme="ocean" aria-label="Ocean theme" title="Ocean"></button>
+      <button data-set-theme="emerald" aria-label="Emerald theme" title="Emerald"></button>
+    </div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
